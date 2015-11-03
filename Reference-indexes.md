@@ -43,7 +43,7 @@ The recommendation when running `isaac-sort-reference` on a single server is to 
 ```bash
 mkdir ${ISAAC_REFERENCE}-tmp
 cd ${ISAAC_REFERENCE}-tmp
-${ISAAC}/bin/isaac-sort-reference -j 1 -w 0 -g ${DOWNLOAD}/genome.fa
+${ISAAC}/bin/isaac-sort-reference -o ./ -j 1 -w 0 -g ${DOWNLOAD}/genome.fa
 ${ISAAC}/bin/isaac-pack-reference -r sorted-reference.xml -o ${DOWNLOAD}/${GENOME}-packed-reference.tar.gz
 mkdir ${ISAAC_REFERENCE}
 cd ${ISAAC_REFERENCE}
